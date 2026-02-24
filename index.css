@@ -10,6 +10,8 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  max-width: 1240px;
+  margin: 0 auto;
 }
 
 .list {
@@ -37,4 +39,44 @@
 }
 .rletter {
   color: #fd6e0a;
+}
+
+/* Banner section desing */
+
+.banner {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 35px 0 230px;
+}
+.button2 {
+  border: none;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.banner-greeting {
+  font-size: 45px;
+  font-weight: 600;
+  color: #474747;
+  margin-bottom: 0px;
+}
+.banner-title {
+  font-size: 85px;
+  font-weight: bold;
+  margin-top: 5px;
+}
+.banner-paragraph {
+  color: #757575;
+  font-size: 18px;
+  font-weight: normal;
+  margin-bottom: 30px;
+}
+
+header {
+  background-image: url("./images/developer.png"), url(./images/header_bg.png);
+  background-repeat: no-repeat;
+  background-position:
+    top left,
+    right bottom;
 }
