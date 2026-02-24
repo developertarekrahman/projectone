@@ -1,0 +1,40 @@
+.open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: normal;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+  font-weight: normal;
+  font-size: 20px;
+}
+.hireme {
+  height: 64px;
+  width: 150px;
+  color: white;
+  background-color: #fd6e0a;
+  align-content: center;
+  text-align: center;
+  font-weight: bold;
+  border-radius: 5px;
+}
+
+.maryname {
+  font-weight: bolder;
+  font-size: 45px;
+}
+.rletter {
+  color: #fd6e0a;
+}
